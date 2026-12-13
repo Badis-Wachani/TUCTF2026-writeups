@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+*.pcap
+*.mp3
+*.gcode
+*.txt
